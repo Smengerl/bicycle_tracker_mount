@@ -34,8 +34,22 @@ Refer to the `print/stl/` and `print/png/` folders for all printable parts and p
 
 | Filename                           | Thumbnail                                                                            | Required | Notes |
 | ---------------------------------- | -------------------------------------------------------------------------------------| -------- | ------|
-| `./print/lower_part.stl`          | <img src="./print/png/lower_part.png" alt="Lower half" width="300"/> | 1        |       |
-| `./print/upper_part.stl`          | <img src="./print/png/upper_part.png" alt="Upper half" width="300"/> | 1        |       |
+| `./print/stl/lower_part.stl`          | <img src="./print/png/lower_part.png" alt="Lower half" width="300"/> | 1        |       |
+| `./print/stl/upper_part.stl`          | <img src="./print/png/upper_part.png" alt="Upper half" width="300"/> | 1        |       |
+
+### Print time and material
+
+**Slicer settings:** Bambu Studio, printer Bambu Lab H2D 0.4 mm nozzle, process *0.20mm Standard @BBL H2D* (2 walls, 5 top / 3 bottom layers), textured PEI plate, one part per plate. PETG, 15 % grid infill, no supports.
+
+The STL files are already turned into print orientation: load them as they are (the picture shows each part on the bed). Times and weights are slicer estimates, not measured prints.
+
+**Mount**
+
+| Part | On the print bed | Qty | Orientation | Time each | Weight each |
+| ---- | ---------------- | --- | ----------- | --------- | ----------- |
+| `lower_part.stl` | <img src="print/png/lower_part.png" width="200"/> | 1 | as loaded | 15 min | 2.9 g |
+| `upper_part.stl` | <img src="print/png/upper_part.png" width="200"/> | 1 | as loaded | 15 min | 2.8 g |
+| **Total** | | | | **30 min** | **6 g** |
 
 ## Standard hardware
 
