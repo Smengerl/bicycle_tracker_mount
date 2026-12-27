@@ -12,15 +12,8 @@ With `Tracker_Halter_2` open and active in Fusion, run from the root of this rep
 
 ```bash
 ../fusion-exporter/fusion_export.py --doc Tracker_Halter_2 export --out print \
-    --width 800 --height 600 --visual shaded_edges --referenced
+    --width 800 --height 600 --visual shaded_edges
 ```
-
-```bash
-rm print/stl/Innensechskant* print/png/Innensechskant*
-```
-
-`--referenced` puts the screws into `full.png`, but also exports them as a part (with a "no print bed face" warning).
-The second command removes those two files.
 
 Expected result: `part_A` and `part_B` as STL and picture, plus `print/zsb/full.png` with the four screws.
 
@@ -40,5 +33,6 @@ Check them if the result differs (`fusion_export.py --doc Tracker_Halter_2 parts
 ### After the export
 
 - Look at the pictures. A pale transparent area or dashed lines are a Fusion display error: close the design without saving, open it again and repeat.
+- Compare the screws in `README.md` with `fusion_export.py --doc Tracker_Halter_2 bom` (4 x M3x8).
 - Check `git diff --stat`. If an STL changed, slice it again and update weight and print time in `README.md`.
 - The design is kept read-only (limit of 10 editable documents). If you unlock it for a change, save and lock it again.
