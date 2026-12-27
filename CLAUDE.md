@@ -39,5 +39,6 @@ Check them if the result differs (`fusion_export.py --doc Tracker_Halter_2 parts
 
 ### After the export
 
-- Look at the pictures, then check `git diff --stat`. If an STL changed, slice it again and update weight and print time in `README.md`.
+- Look at the pictures. A pale transparent area or dashed lines are a Fusion display error: close the design without saving, open it again and repeat.
+- Check `git diff --stat`. If an STL changed, slice it again and update weight and print time in `README.md`.
 - The design is kept read-only (limit of 10 editable documents). If you unlock it for a change, save and lock it again.

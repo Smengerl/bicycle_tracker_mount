@@ -24,7 +24,7 @@ Very simple mount for inexpensive Bluetooth trackers for installation on a bicyc
 
 ![Assembly overview](./print/zsb/full.png)
 
-*The overview is shown upside down: part B with the screws faces the ground.*
+*The overview shows the screws on top to make the construction easier to see. On the saddle the mount sits the other way up, so that the screws can be reached from below the saddle.*
 
 | Example 1 | Example 2 | Example 3 |
 | --------- | --------- | --------- |
