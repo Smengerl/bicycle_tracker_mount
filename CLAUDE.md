@@ -22,7 +22,7 @@ rm print/stl/Innensechskant* print/png/Innensechskant*
 `--referenced` puts the screws into `full.png`, but also exports them as a part (with a "no print bed face" warning).
 The second command removes those two files.
 
-Expected result: `upper_part` and `lower_part` as STL and picture, plus `print/zsb/full.png` with the four screws.
+Expected result: `part_A` and `part_B` as STL and picture, plus `print/zsb/full.png` with the four screws.
 
 The same export in the dialog: **Export all parts to print**, chapter *Pictures*: width 800, height 600,
 visualization *Shaded, visible edges*, *Transparent background* off.
@@ -31,7 +31,7 @@ visualization *Shaded, visible edges*, *Transparent background* off.
 
 Check them if the result differs (`fusion_export.py --doc Tracker_Halter_2 parts`):
 
-- `upper_part` and `lower_part` have a print bed face (`mark`).
+- `part_A` and `part_B` have a print bed face (`mark`).
 - `_Tracker`, `_Stange` and the group `tracker_body` are excluded from print (`exclude`).
 - `full.png` shows the visible parts from the current view: set an isometric view and zoom to fit before exporting.
 

@@ -1,12 +1,12 @@
 
-# GPS Tracker Mount for Bicycle Saddle
+# Bluetooth Tracker Mount for Bicycle Saddle
 
 [![3D Printing](https://img.shields.io/badge/3D_printing-STL-green)](#)
 [![License](https://img.shields.io/badge/license-CC%20BY--SA%204.0-blue)](http://creativecommons.org/licenses/by-sa/4.0/)
 
-<img src="./print/saddle_1.jpg" alt="GPS tracker mount installed under a bicycle saddle" width="480" />
+<img src="./print/saddle_1.jpg" alt="Tracker mount installed under a bicycle saddle" width="480" />
 
-A 3D-printed GPS tracker mount for installation underneath most common bicycle saddles.
+A 3D-printed mount for a Bluetooth tracker (Google Find My Device / Find Hub) underneath a bicycle saddle with round rails.
 
 ## Table of Contents
 
@@ -20,9 +20,11 @@ A 3D-printed GPS tracker mount for installation underneath most common bicycle s
 
 ## Overview
 
-Very simple mount for inexpensive GPS trackers for installation on a bicycle saddle. Consists of only two parts and 4 screws, and can be printed and assembled in just a few minutes.
+Very simple mount for inexpensive Bluetooth trackers for installation on a bicycle saddle. Consists of only two parts and 4 screws, and can be printed and assembled in just a few minutes.
 
 ![Assembly overview](./print/zsb/full.png)
+
+*The overview is shown upside down: part B with the screws faces the ground.*
 
 | Example 1 | Example 2 | Example 3 |
 | --------- | --------- | --------- |
@@ -34,8 +36,8 @@ Refer to the `print/stl/` and `print/png/` folders for all printable parts and p
 
 | Filename                           | Thumbnail                                                                            | Required | Notes |
 | ---------------------------------- | -------------------------------------------------------------------------------------| -------- | ------|
-| `./print/stl/lower_part.stl`          | <img src="./print/png/lower_part.png" alt="Lower half" width="300"/> | 1        |       |
-| `./print/stl/upper_part.stl`          | <img src="./print/png/upper_part.png" alt="Upper half" width="300"/> | 1        |       |
+| `./print/stl/part_A.stl` | <img src="./print/png/part_A.png" alt="Part A" width="300"/> | 1 | Saddle side, above the rails. Screw holes 3.0 mm, the screws cut into them |
+| `./print/stl/part_B.stl` | <img src="./print/png/part_B.png" alt="Part B" width="300"/> | 1 | Ground side, below the rails. Screw holes 3.6 mm with a 7 mm recess for the heads |
 
 ### Print time and material
 
@@ -47,18 +49,35 @@ The STL files are already turned into print orientation: load them as they are (
 
 | Part | On the print bed | Qty | Orientation | Time each | Weight each |
 | ---- | ---------------- | --- | ----------- | --------- | ----------- |
-| `lower_part.stl` | <img src="print/png/lower_part.png" width="200"/> | 1 | as loaded | 15 min | 2.9 g |
-| `upper_part.stl` | <img src="print/png/upper_part.png" width="200"/> | 1 | as loaded | 15 min | 2.8 g |
+| `part_A.stl` | <img src="print/png/part_A.png" width="200"/> | 1 | as loaded | 15 min | 2.9 g |
+| `part_B.stl` | <img src="print/png/part_B.png" width="200"/> | 1 | as loaded | 15 min | 2.8 g |
 | **Total** | | | | **30 min** | **6 g** |
 
 ## Standard hardware
 
-- 4 M3*8mm cylinder head screws
-- Compatible GPS tracker: [the tracker this mount was designed for](https://de.aliexpress.com/item/1005009320220018.html)
+- 4 × M3×8 mm screws. The head type does not matter: cylinder head screws work, button head screws sit flatter.
+- Screwdriver or hex key matching the screws (2.5 mm for cylinder head, 2 mm for button head)
+- About 6 g PETG
+- A round Bluetooth tracker for Google Find My Device, up to about 37.5 mm in diameter and 7 mm thick ([the one this mount was designed for](https://de.aliexpress.com/item/1005009320220018.html))
+
+## Does it fit your saddle?
+
+Calculated from the model, only the author's saddle has been tried:
+
+| | |
+| --- | --- |
+| Rail diameter | 7 mm round rails (the closed groove is 7.4 mm high) |
+| Distance between the rails, centre to centre, at the mount | about 49 to 59 mm |
+| Rail angle | rails need not be parallel; up to about 15° off the groove on each side |
+| Tracker pocket | 38 mm diameter, 7.4 mm high |
 
 ## Assembly
 
-Place the tracker in the lower shell, hold it against the steel rails of the saddle, and then screw the upper part to the underside using the cylinder head screws.
+1. Lay part A onto the two rails from above, with the rails in its grooves.
+2. Put the tracker into part B.
+3. Hold part B with the tracker against part A from below.
+4. Insert the four screws from below through part B and screw them into part A.
+5. Tighten gently and crosswise. The screws cut into plastic and the wall next to the holes is thin: stop as soon as the two parts touch.
 
 <img src="./print/assembly.gif">
 
