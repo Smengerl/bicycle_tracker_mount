@@ -1,38 +1,67 @@
 # Bluetooth Tracker Mount
 
-## Keep the print files up to date
+## Where the files come from
 
-The files in `print/stl`, `print/png` and `print/zsb/full.png` are generated from the Fusion design `Tracker_Halter_2`
-(project `gps_tracker_sattelhalter`) with the [AutoExporter](https://github.com/Smengerl/fusion-exporter), expected next to
-this repository. Never edit them by hand.
+| Files | Source |
+| ----- | ------ |
+| `print/stl`, `print/png/part_*.png`, `print/zsb/full.png`, `print/rendering` | Fusion design `Tracker_Halter_2` (project `gps_tracker_sattelhalter`), [AutoExporter](#exporting-the-print-files) |
+| `print/assembly.gif` | Fusion design `Tracker_Halter_2`, storyboard in the workspace *Animation*, [video](#assembly-animation) |
+| `print/full_export.f3z` | Fusion design `Tracker_Halter_2`, [archive](#fusion-archive) |
+| `print/saddle_*.jpg` | photos |
+| `print/png/tracker_body.png`, `print/zsb/tracker_body.png` | left over from an earlier exporter, not regenerated and not used |
 
-**Whenever a part changes in Fusion, export again** and commit the result.
+After a change of the design, renew all files that come from it.
 
-With `Tracker_Halter_2` open and active in Fusion, run from the root of this repository:
+## Exporting the print files
+
+The files are generated with the [AutoExporter](https://github.com/Smengerl/fusion-exporter), expected next to this
+repository. Never edit them by hand.
+
+With `Tracker_Halter_2` open and active in Fusion, show the view `iso`, then run from the root of this repository:
 
 ```bash
 ../fusion-exporter/fusion_export.py --doc Tracker_Halter_2 export --out print \
-    --width 800 --height 600 --visual shaded_edges
+    --width 800 --height 600 --visual shaded_edges --no-zsb \
+    --render-width 842 --render-height 632
 ```
 
-Expected result: `part_A` and `part_B` as STL and picture, plus `print/zsb/full.png` with the four screws.
+Expected result: `part_A` and `part_B` as STL and picture, `print/zsb/full.png` and the renderings `iso`, `mounted`, `open`.
 
-The same export in the dialog: **Export all parts to print**, chapter *Pictures*: width 800, height 600,
-visualization *Shaded, visible edges*, *Transparent background* off.
+### Settings in the Fusion design
 
-### Settings kept in the Fusion design
-
-Check them if the result differs (`fusion_export.py --doc Tracker_Halter_2 parts`):
-
-- `part_A` and `part_B` have a print bed face (`mark`).
-- `_Tracker`, `_Stange` and the group `tracker_body` are excluded from print (`exclude`).
-- `full.png` shows the visible parts from the current view: set an isometric view and zoom to fit before exporting.
-
-`print/png/tracker_body.png` and `print/zsb/tracker_body.png` are left over from an earlier exporter and are not regenerated.
+- `part_A` and `part_B` have a print bed face and the material `PETG`. A new material also resets the colour.
+- Excluded from print: `_Tracker`, `_Bluetooth tracker`, `_Stange` and the group `tracker_body`.
+- The mount is derived from the body in `_Tracker` (36 x 7.75 mm, larger than the pocket is high): keep it, but hidden. The visible
+  tracker is `_Bluetooth tracker`: 36 mm from the design, 7 mm thick as in `README.md`, print on it from the photos. Not measured.
+- The bodies `_ohr_links` and `_ohr_rechts` are hidden left overs and not part of the mount.
+- Named views (`fusion_export.py --doc Tracker_Halter_2 views`): `iso`, `mounted` (from below, as on the saddle), `open` (without
+  `part_B` and screws).
 
 ### After the export
 
-- Look at the pictures. A pale transparent area or dashed lines are a Fusion display error: close the design without saving, open it again and repeat.
+- Look at the pictures, then check `git diff --stat`. A pale slanted veil over a picture is a Fusion display error:
+  close the design without saving, open it again and repeat.
 - Compare the screws in `README.md` with `fusion_export.py --doc Tracker_Halter_2 bom` (4 x M3x8).
-- Check `git diff --stat`. If an STL changed, slice it again and update weight and print time in `README.md`.
+- If an STL changed, slice it again and update weight and print time in `README.md`.
 - The design is kept read-only (limit of 10 editable documents). If you unlock it for a change, save and lock it again.
+
+## Assembly animation
+
+`print/assembly.gif` is the storyboard of the design (7 s, 800 x 600), published as a video and converted to GIF.
+
+1. Open `Tracker_Halter_2` and switch to the workspace *Animation*.
+2. Switch view recording **on** (*View*), otherwise the video ignores the camera moves. While it is on, do not zoom, pan or
+   orbit: each move is recorded.
+3. *Publish > Publish Video*: all storyboards, 800 x 600. Save as MP4 on the computer, outside this repository.
+4. Convert it from the root of this repository, with the path of the video instead of `mount.mp4`:
+
+   ```bash
+   ffmpeg -y -i mount.mp4 -vf "fps=12.5,split[a][b];[a]palettegen=stats_mode=full[p];[b][p]paletteuse=dither=none:diff_mode=rectangle" -loop 0 print/assembly.gif
+   ```
+
+5. Close the design without saving and open it again. Otherwise the AutoExporter can fail.
+
+## Fusion archive
+
+`print/full_export.f3z` is the complete design including the linked screws. Save the design first, wait until the upload is
+finished, then *File > Export*, type *f3z*, on the computer. If the file is empty, export again.
