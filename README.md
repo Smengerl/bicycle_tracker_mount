@@ -30,13 +30,16 @@ Very simple mount for inexpensive Bluetooth trackers for installation on a bicyc
 | --------- | --------- | --------- |
 | <img src="./print/saddle_1.jpg" width="320" alt="Mount under saddle, example 1"> | <img src="./print/saddle_2.jpg" width="320" alt="Mount under saddle, example 2"> | <img src="./print/saddle_3.jpg" width="320" alt="Mount under saddle, example 3"> |
 
+> [!NOTE]
+> In December 2026 the four screw holes moved outwards to make the walls around them thicker (at least 0.8 mm instead of 0.2 mm). Parts from before and after this change do not fit together, so always print both. The photos still show the earlier shape. The new shape has not been test printed yet.
+
 ## 3D-printed parts
 
 Refer to the `print/stl/` and `print/png/` folders for all printable parts and preview images.
 
 | Filename                           | Thumbnail                                                                            | Required | Notes |
 | ---------------------------------- | -------------------------------------------------------------------------------------| -------- | ------|
-| `./print/stl/part_A.stl` | <img src="./print/png/part_A.png" alt="Part A" width="300"/> | 1 | Saddle side, above the rails. Screw holes 3.0 mm, the screws cut into them |
+| `./print/stl/part_A.stl` | <img src="./print/png/part_A.png" alt="Part A" width="300"/> | 1 | Saddle side, above the rails. Screw holes 2.7 mm, the screws cut into them |
 | `./print/stl/part_B.stl` | <img src="./print/png/part_B.png" alt="Part B" width="300"/> | 1 | Ground side, below the rails. Screw holes 3.6 mm with a 7 mm recess for the heads |
 
 ### Print time and material
@@ -49,13 +52,13 @@ The STL files are already turned into print orientation: load them as they are (
 
 | Part | On the print bed | Qty | Orientation | Time each | Weight each |
 | ---- | ---------------- | --- | ----------- | --------- | ----------- |
-| `part_A.stl` | <img src="print/png/part_A.png" width="200"/> | 1 | as loaded | 15 min | 2.9 g |
-| `part_B.stl` | <img src="print/png/part_B.png" width="200"/> | 1 | as loaded | 15 min | 2.8 g |
-| **Total** | | | | **30 min** | **6 g** |
+| `part_A.stl` | <img src="print/png/part_A.png" width="200"/> | 1 | as loaded | 15 min | 3.1 g |
+| `part_B.stl` | <img src="print/png/part_B.png" width="200"/> | 1 | as loaded | 16 min | 3.1 g |
+| **Total** | | | | **31 min** | **6 g** |
 
 ## Standard hardware
 
-- 4 × M3×8 mm screws. The head type does not matter: cylinder head screws work, button head screws sit flatter.
+- 4 × M3×8 mm screws. They reach about 4.3 mm into part A and end about 0.4 mm before its outer face, so do not use longer ones. The head type does not matter: cylinder head screws work, button head screws sit flatter.
 - Screwdriver or hex key matching the screws (2.5 mm for cylinder head, 2 mm for button head)
 - About 6 g PETG
 - A round Bluetooth tracker for Google Find My Device, up to about 37.5 mm in diameter and 7 mm thick ([the one this mount was designed for](https://de.aliexpress.com/item/1005009320220018.html))
@@ -68,7 +71,7 @@ Calculated from the model, only the author's saddle has been tried:
 | --- | --- |
 | Rail diameter | 7 mm round rails (the closed groove is 7.4 mm high) |
 | Distance between the rails, centre to centre, at the mount | about 49 to 59 mm |
-| Rail angle | rails need not be parallel; up to about 15° off the groove on each side |
+| Rail angle | rails need not be parallel. Up to about 15° off the groove on each side if the rails are 54 to 55 mm apart, less towards the limits (about 7° at 51 mm, 11° at 57 mm, 1 to 2° at 49 and 59 mm) |
 | Tracker pocket | 38 mm diameter, 7.4 mm high |
 
 ## Assembly
@@ -77,7 +80,7 @@ Calculated from the model, only the author's saddle has been tried:
 2. Put the tracker into part B.
 3. Hold part B with the tracker against part A from below.
 4. Insert the four screws from below through part B and screw them into part A.
-5. Tighten gently and crosswise. The screws cut into plastic and the wall next to the holes is thin: stop as soon as the two parts touch.
+5. Turn the screws in slowly and straight, they cut their own thread into the 2.7 mm holes. Then tighten gently and crosswise, and stop as soon as the two parts touch: the wall around the holes is only about 1 mm thick.
 
 <img src="./print/assembly.gif">
 
