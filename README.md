@@ -22,7 +22,7 @@ A 3D-printed mount for a Bluetooth tracker (Google Find My Device / Find Hub) un
 
 Very simple mount for inexpensive Bluetooth trackers for installation on a bicycle saddle. Consists of only two parts and 4 screws, and can be printed and assembled in just a few minutes.
 
-![Assembly overview](./print/zsb/full.png)
+![Assembly overview](./print/rendering/iso.png)
 
 *The overview shows the screws on top to make the construction easier to see. On the saddle the mount sits the other way up, so that the screws can be reached from below the saddle.*
 
@@ -76,13 +76,17 @@ Calculated from the model, only the author's saddle has been tried:
 
 ## Assembly
 
+| Tracker in part A, part B removed | Mounted, seen from below the saddle |
+| --- | --- |
+| <img src="./print/rendering/open.png" width="400" alt="Tracker lying in part A"> | <img src="./print/rendering/mounted.png" width="400" alt="Mount on the rails seen from below"> |
+
 1. Lay part A onto the two rails from above, with the rails in its grooves.
 2. Put the tracker into part B.
 3. Hold part B with the tracker against part A from below.
 4. Insert the four screws from below through part B and screw them into part A.
 5. Turn the screws in slowly and straight, they cut their own thread into the 2.7 mm holes. Then tighten gently and crosswise, and stop as soon as the two parts touch: the wall around the holes is only about 1 mm thick.
 
-<img src="./print/assembly.gif">
+<img src="./print/assembly.gif" alt="Animation of the assembly">
 
 ## Development
 
@@ -97,7 +101,7 @@ This project is licensed under the Creative Commons Attribution-ShareAlike 4.0 I
 
 ## Authors
 
-- Simon Gerlach <https://github.com/Smenger>
+- Simon Gerlach <https://github.com/Smengerl>
 
 ---
 
