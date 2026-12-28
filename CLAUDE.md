@@ -5,7 +5,7 @@
 | Files | Source |
 | ----- | ------ |
 | `print/stl`, `print/png/part_*.png`, `print/zsb/full.png`, `print/rendering` | Fusion design `Tracker_Halter_2` (project `gps_tracker_sattelhalter`), [AutoExporter](#exporting-the-print-files) |
-| `print/assembly.gif` | Fusion design `Tracker_Halter_2`, storyboard in the workspace *Animation*, [video](#assembly-animation) |
+| `print/assembly.gif` | Fusion design `Tracker_Halter_2`, storyboard `Montage` in the workspace *Animation*, [video](#assembly-animation) |
 | `print/full_export.f3z` | Fusion design `Tracker_Halter_2`, [archive](#fusion-archive) |
 | `print/saddle_*.jpg` | photos |
 | `print/png/tracker_body.png`, `print/zsb/tracker_body.png` | left over from an earlier exporter, not regenerated and not used |
@@ -47,19 +47,20 @@ Expected result: `part_A` and `part_B` as STL and picture, `print/zsb/full.png` 
 
 ## Assembly animation
 
-`print/assembly.gif` is the storyboard of the design (7 s, 800 x 600), published as a video and converted to GIF.
+`print/assembly.gif` is the storyboard `Montage` of the design (8 s, 800 x 600), published as a video and converted to GIF.
 
-1. Open `Tracker_Halter_2` and switch to the workspace *Animation*.
+1. Open `Tracker_Halter_2`, switch to the workspace *Animation* and activate the storyboard `Montage`. `Drehbuch1` is the old
+   one with the hidden `_Tracker`.
 2. Switch view recording **on** (*View*), otherwise the video ignores the camera moves. While it is on, do not zoom, pan or
    orbit: each move is recorded.
-3. *Publish > Publish Video*: all storyboards, 800 x 600. Save as MP4 on the computer, outside this repository.
+3. *Publish > Publish Video*: current storyboard, 800 x 600. Save as MP4 on the computer, outside this repository.
 4. Convert it from the root of this repository, with the path of the video instead of `mount.mp4`:
 
    ```bash
    ffmpeg -y -i mount.mp4 -vf "fps=12.5,split[a][b];[a]palettegen=stats_mode=full[p];[b][p]paletteuse=dither=none:diff_mode=rectangle" -loop 0 print/assembly.gif
    ```
 
-5. Close the design without saving and open it again. Otherwise the AutoExporter can fail.
+5. Close the design without saving.
 
 ## Fusion archive
 
