@@ -5,6 +5,7 @@
 | Files | Source |
 | ----- | ------ |
 | `print/stl`, `print/png/part_*.png`, `print/zsb/full.png`, `print/rendering` | Fusion design `Tracker_Halter_2` (project `gps_tracker_sattelhalter`), [AutoExporter](#exporting-the-print-files) |
+| `print/gallery` (pictures in the README) | Fusion design `Tracker_Halter_2`, [`print/render_gallery.py`](#gallery-renderings) |
 | `print/assembly.gif` | Fusion design `Tracker_Halter_2`, storyboard `Montage` in the workspace *Animation*, [video](#assembly-animation) |
 | `print/full_export.f3z` | Fusion design `Tracker_Halter_2`, [archive](#fusion-archive) |
 | `print/saddle_*.jpg` | photos |
@@ -66,3 +67,10 @@ Expected result: `part_A` and `part_B` as STL and picture, `print/zsb/full.png` 
 
 `print/full_export.f3z` is the complete design including the linked screws. Save the design first, wait until the upload is
 finished, then *File > Export*, type *f3z*, on the computer. If the file is empty, export again.
+
+## Gallery renderings
+
+`print/render_gallery.py` renders the README pictures with Fusion's local renderer (a few minutes). Run it after a change
+that shows: open `Tracker_Halter_2` read-only and without unsaved changes, run the script in Fusion (MCP or *Scripts and
+Add-Ins*), then close the design **without saving**. Camera angles and exploded offsets are at the top of the script.
+`print/rendering` still comes from the AutoExporter and is not shown in the README.
