@@ -4,13 +4,17 @@
 [![3D Printing](https://img.shields.io/badge/3D_printing-STL-green)](#)
 [![License](https://img.shields.io/badge/license-CC%20BY--SA%204.0-blue)](http://creativecommons.org/licenses/by-sa/4.0/)
 
-<img src="./print/saddle_1.jpg" alt="Tracker mount installed under a bicycle saddle" width="480" />
+**Out of sight, never out of mind.** A slim holder that clamps a Bluetooth tracker between the rails of your saddle, so your bike shows up in Google's Find Hub. Two printed parts, four screws, about half an hour on the printer.
 
-A 3D-printed mount for a Bluetooth tracker (Google Find My Device / Find Hub) underneath a bicycle saddle with round rails.
+<img src="./print/gallery/hero.jpg" alt="Tracker mount clamped to two saddle rails" width="820" />
+
+*Rendering, shown upside down: on the bike the screws face the ground.*
 
 ## Table of Contents
 
 - [Overview](#overview)
+- [Inside](#inside)
+- [On the bike](#on-the-bike)
 - [3D-printed Parts](#3d-printed-parts)
 - [Standard Hardware](#standard-hardware)
 - [Assembly](#assembly)
@@ -20,41 +24,41 @@ A 3D-printed mount for a Bluetooth tracker (Google Find My Device / Find Hub) un
 
 ## Overview
 
-Very simple mount for inexpensive Bluetooth trackers for installation on a bicycle saddle. Consists of only two parts and 4 screws, and can be printed and assembled in just a few minutes.
+A very simple mount for inexpensive round Bluetooth trackers. It sits under the saddle where nobody looks, needs no drilling or glue and is removed again with a screwdriver.
 
-![Assembly overview](./print/rendering/iso.png)
+- **🕵️ Discreet** - Hidden between the saddle rails
+- **🧩 Simple** - Two parts and four screws
+- **🖨️ Quick to print** - No supports, about half an hour and 6 g of PETG
+- **🔧 Tolerant** - Fits round rails about 49 to 59 mm apart, they need not be parallel
 
-*The overview shows the screws on top to make the construction easier to see. On the saddle the mount sits the other way up, so that the screws can be reached from below the saddle.*
+## Inside
 
-| Example 1 | Example 2 | Example 3 |
-| --------- | --------- | --------- |
-| <img src="./print/saddle_1.jpg" width="320" alt="Mount under saddle, example 1"> | <img src="./print/saddle_2.jpg" width="320" alt="Mount under saddle, example 2"> | <img src="./print/saddle_3.jpg" width="320" alt="Mount under saddle, example 3"> |
+The tracker is held in a sandwich: part A lies on the rails from above, part B closes it from below and the screws pull both together.
+
+<img src="./print/gallery/exploded.jpg" alt="Exploded view: part A, the rails, the tracker, part B and four screws" width="820" />
+
+*From bottom to top: part A, rails, tracker, part B and the screws.*
+
+## On the bike
+
+| | | |
+| --- | --- | --- |
+| <img src="./print/saddle_1.jpg" width="270" alt="Mount under the saddle, example 1"> | <img src="./print/saddle_2.jpg" width="270" alt="Mount under the saddle, example 2"> | <img src="./print/saddle_3.jpg" width="270" alt="Mount under the saddle, example 3"> |
 
 > [!NOTE]
 > In December 2026 the four screw holes moved outwards to make the walls around them thicker (at least 0.8 mm instead of 0.2 mm). Parts from before and after this change do not fit together, so always print both. The photos still show the earlier shape. The new shape has not been test printed yet.
 
 ## 3D-printed parts
 
-Refer to the `print/stl/` and `print/png/` folders for all printable parts and preview images.
+Print one of each. The STL files are already turned into print orientation: load them as they are (the picture shows each part on the bed).
 
-| Filename                           | Thumbnail                                                                            | Required | Notes |
-| ---------------------------------- | -------------------------------------------------------------------------------------| -------- | ------|
-| `./print/stl/part_A.stl` | <img src="./print/png/part_A.png" alt="Part A" width="300"/> | 1 | Saddle side, above the rails. Screw holes 2.7 mm, the screws cut into them |
-| `./print/stl/part_B.stl` | <img src="./print/png/part_B.png" alt="Part B" width="300"/> | 1 | Ground side, below the rails. Screw holes 3.6 mm with a 7 mm recess for the heads |
+| Part | On the print bed | Notes | Print time | Weight |
+| ---- | ---------------- | ----- | ---------- | ------ |
+| [`part_A.stl`](print/stl/part_A.stl) | <img src="print/png/part_A.png" alt="Part A" width="200"/> | Saddle side, above the rails. Screw holes 2.7 mm, the screws cut into them | 15 min | 3.1 g |
+| [`part_B.stl`](print/stl/part_B.stl) | <img src="print/png/part_B.png" alt="Part B" width="200"/> | Ground side, below the rails. Screw holes 3.6 mm with a 7 mm recess for the heads | 16 min | 3.1 g |
+| **Total** | | | **31 min** | **6 g** |
 
-### Print time and material
-
-**Slicer settings:** Bambu Studio, printer Bambu Lab H2D 0.4 mm nozzle, process *0.20mm Standard @BBL H2D* (2 walls, 5 top / 3 bottom layers), textured PEI plate, one part per plate. PETG, 15 % grid infill, no supports.
-
-The STL files are already turned into print orientation: load them as they are (the picture shows each part on the bed). Times and weights are slicer estimates, not measured prints.
-
-**Mount**
-
-| Part | On the print bed | Qty | Orientation | Time each | Weight each |
-| ---- | ---------------- | --- | ----------- | --------- | ----------- |
-| `part_A.stl` | <img src="print/png/part_A.png" width="200"/> | 1 | as loaded | 15 min | 3.1 g |
-| `part_B.stl` | <img src="print/png/part_B.png" width="200"/> | 1 | as loaded | 16 min | 3.1 g |
-| **Total** | | | | **31 min** | **6 g** |
+**Slicer settings:** Bambu Studio, printer Bambu Lab H2D 0.4 mm nozzle, process *0.20mm Standard @BBL H2D* (2 walls, 5 top / 3 bottom layers), textured PEI plate, one part per plate. PETG, 15 % grid infill, no supports. Times and weights are slicer estimates, not measured prints.
 
 ## Standard hardware
 
@@ -78,7 +82,7 @@ Calculated from the model, only the author's saddle has been tried:
 
 | Tracker in part A, part B removed | Mounted, seen from below the saddle |
 | --- | --- |
-| <img src="./print/rendering/open.png" width="400" alt="Tracker lying in part A"> | <img src="./print/rendering/mounted.png" width="400" alt="Mount on the rails seen from below"> |
+| <img src="./print/gallery/open.jpg" width="400" alt="Tracker lying in part A between the rails"> | <img src="./print/gallery/mounted.jpg" width="400" alt="Mount on the rails seen from below"> |
 
 1. Lay part A onto the two rails from above, with the rails in its grooves.
 2. Put the tracker into part B.
@@ -93,7 +97,7 @@ Calculated from the model, only the author's saddle has been tried:
 Contributions are welcome.  
 See `CONTRIBUTING.md` for details and follow the `CODE_OF_CONDUCT.md` when contributing.
 
-All .stl, .png, and assembly pictures are automatically exported via my Fusion add-in, see [here](https://github.com/smengerl/fusion-exporter)
+The STL files and part pictures are exported with my Fusion add-in, see [here](https://github.com/smengerl/fusion-exporter); the gallery renderings come from [`print/render_gallery.py`](print/render_gallery.py).
 
 ## License
 
